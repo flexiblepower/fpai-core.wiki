@@ -25,4 +25,5 @@
   - [[Energy App|EnergyApp]]
   - [[Developing a Widget|Widget]]
   - [[Running the FPAI examples|RunningExamples]]
+  - [[Testing the Widget|TestingTheWidgets]]
 - [[A. Glossary|Glossary]]
