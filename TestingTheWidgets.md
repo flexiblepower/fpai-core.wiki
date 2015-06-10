@@ -1,8 +1,8 @@
 # Testing the widgets
-Testing of your code can be very useful. However, testing of JavaScript code can be quite tricky, because it is a client side language and therefore needs a browser. This chapter explains how we solved this problem and which techniques we are using. We hope this chapter will help you by setting up some the most important parts of your test suite.
+Testing of your code can be very useful. However, testing of JavaScript code can be quite tricky, because it is a client side language and therefore needs a browser. This chapter explains how we solved this problem and which techniques we are using. We hope this chapter will help you by setting up some of the most important parts of your test suite.
 
 ## Techniques and frameworks
-We are using a combination of frameworks and techniques. Because we are testing JavaScript code, the is the need for a browser. However, on our server we are not running any browsers. We do have [NodeJS](https://nodejs.org/) to our disposal. We have chosen for a combination of the following tools:
+We are using a combination of frameworks and techniques. Because we are testing JavaScript code, there is the need for a browser. However, on our server we are not running any browsers. We do have [NodeJS](https://nodejs.org/) to our disposal. We have chosen for a combination of the following tools:
 
 - [Mocha](http://mochajs.org/)
 - [PhantomJS](http://phantomjs.org/)
